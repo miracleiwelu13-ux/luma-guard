@@ -52,7 +52,7 @@ export default function Pricing() {
         </div>
 
         <p className="pricing-note">
-          Paid plans are not open yet. Join the waitlist and we'll tell you first. Questions? <Link to="/contact">Get in touch.</Link>
+          Paid plans are not open yet. Join the waitlist and we'll tell you first. Free is free for good. Questions? <Link to="/contact">Get in touch.</Link>
         </p>
 
       </div>
