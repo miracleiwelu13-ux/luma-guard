@@ -6,15 +6,15 @@ import './PricingPage.css'
 const faqs = [
   {
     q: "Is the free version actually useful?",
-    a: "Yes. We don't put basic safety behind a paywall like a lot of other apps do. The 60-minute timer, incognito coverage and the 100-word uninstall passage work fully on the free plan. We only plan to charge for the extra tools and the group features."
+    a: "Yes. We don't put basic safety behind a paywall like a lot of other apps do. The phone-wide blocking, the 1-hour wait, uninstall protection and the AI companion all work fully on the free plan. We only plan to charge for the extra tools and the group features."
   },
   {
-    q: "When can I buy Pro or Squad?",
-    a: "Not yet. Paid plans are still being built. Join the waitlist and we'll email you when they open. When they do, you'll be able to cancel any time."
+    q: "When can I buy Premium or Squad?",
+    a: "Not yet. Paid plans are still being finished. Join the waitlist and we'll email you when they open. When they do, you'll be able to cancel any time."
   },
   {
     q: "How will the Squad plan work?",
-    a: "One bill will cover up to 4 people. You'll link your accounts to share a group streak. If someone tries to get around the vault, the alert goes privately to their partner, who decides whether to tell the group."
+    a: "One person pays and creates a squad of up to 4. The leader invites each person by email, and nobody can join without an invite. Everyone in the squad sees each other's name and streak, and can send a kind preset message. Nothing about anyone's urges or browsing is ever shared."
   },
 ]
 
