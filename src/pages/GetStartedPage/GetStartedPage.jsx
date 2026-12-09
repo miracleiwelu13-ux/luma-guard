@@ -43,7 +43,7 @@ export default function GetStartedPage() {
           <div className="problem-badge">Early Access</div>
           <h1>Take back your focus.</h1>
           <p>
-            LumaGuard is currently in private beta. Drop your email below to get early access to the Chrome extension before it hits the public store.
+            LumaGuard for Android is in testing and will be on Google Play soon. Drop your email below and we'll tell you the day it is live.
           </p>
 
           {submitted ? (
@@ -54,7 +54,7 @@ export default function GetStartedPage() {
             >
               <i className="bi bi-check-circle-fill"></i>
               <h3>You're on the list.</h3>
-              <p>Keep an eye on your inbox. We'll email you when LumaGuard is available.</p>
+              <p>Keep an eye on your inbox. We'll email you when LumaGuard is on Google Play.</p>
             </motion.div>
           ) : (
             <form className="gs-form" onSubmit={handleSubmit}>
@@ -82,6 +82,10 @@ export default function GetStartedPage() {
               <i className="bi bi-lock"></i>
               <span>No credit card required</span>
             </div>
+            <div className="gs-feature">
+              <i className="bi bi-phone"></i>
+              <span>Made for Android</span>
+            </div>
           </div>
         </div>
 
@@ -97,15 +101,15 @@ export default function GetStartedPage() {
               {/* Fake browser UI inside the laptop */}
               <div className="browser-bar">
                 <div className="dots"><span></span><span></span><span></span></div>
-                <div className="url-bar">chrome://extensions</div>
+                <div className="url-bar">LumaGuard for Android</div>
               </div>
               {/* Extension UI */}
               <div className="extension-ui">
                 <div className="ext-status">
                   <i className="bi bi-shield-lock-fill"></i>
                   <div>
-                    <h4>LumaGuard Active</h4>
-                    <p>Protection is running.</p>
+                    <h4>Protection is on</h4>
+                    <p>Adult sites are blocked.</p>
                   </div>
                 </div>
                 <div className="ext-stats">
