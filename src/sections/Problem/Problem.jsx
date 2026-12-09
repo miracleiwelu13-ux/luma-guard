@@ -19,7 +19,7 @@ function Problem() {
               <div className="dot red"></div>
               <div className="dot yellow"></div>
               <div className="dot green"></div>
-              <div className="window-title">Extensions</div>
+              <div className="window-title">LumaGuard</div>
             </div>
             <div className="window-body">
               <div className="extension-row">
@@ -58,7 +58,7 @@ function Problem() {
           </p>
 
           <p className="problem-text">
-            A 60-minute vault. A 100-word passage you have to type by hand to uninstall. An optional accountability partner who is told if you try. It is not unbreakable, but it makes sure a weak moment doesn't get the final say.
+            A passage you have to type by hand. A full hour to wait. Uninstall protection, and partners who are told if you try. It is not unbreakable, but it makes sure a weak moment doesn't get the final say.
           </p>
         </motion.div>
 
