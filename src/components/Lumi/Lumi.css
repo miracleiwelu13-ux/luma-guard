@@ -1,0 +1,26 @@
+.lumi { overflow: visible; display: block; }
+
+.lumi-bob { animation: lumi-bob 4s ease-in-out infinite; transform-box: fill-box; }
+.lumi-cheer .lumi-bob { animation-duration: 1.4s; }
+
+.lumi-wing { transform-box: fill-box; transform-origin: center; animation: lumi-flap-l 0.5s ease-in-out infinite alternate; }
+.lumi-wing-r { animation-name: lumi-flap-r; }
+
+.lumi-eye { transform-box: fill-box; transform-origin: center; animation: lumi-blink 4.5s infinite; }
+
+.lumi-bulb-glow { animation: lumi-pulse 2s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+
+.lumi-spark { animation: lumi-twinkle 2.4s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+.lumi-spark.s2 { animation-delay: .8s; }
+.lumi-spark.s3 { animation-delay: 1.6s; }
+
+@keyframes lumi-bob { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-12px); } }
+@keyframes lumi-flap-l { from { transform: rotate(-25deg); } to { transform: rotate(-4deg); } }
+@keyframes lumi-flap-r { from { transform: rotate(25deg); } to { transform: rotate(4deg); } }
+@keyframes lumi-blink { 0%,92%,100% { transform: scaleY(1); } 96% { transform: scaleY(0.08); } }
+@keyframes lumi-pulse { 0%,100% { opacity: .25; transform: scale(1); } 50% { opacity: .6; transform: scale(1.25); } }
+@keyframes lumi-twinkle { 0%,100% { opacity: .25; transform: scale(.6); } 50% { opacity: 1; transform: scale(1.1); } }
+
+@media (prefers-reduced-motion: reduce) {
+  .lumi *, .lumi { animation: none !important; }
+}
