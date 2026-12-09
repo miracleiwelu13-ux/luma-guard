@@ -3,52 +3,50 @@ import { motion } from 'framer-motion'
 import './FeaturesTeaser.css'
 
 const topFeatures = [
-  // --- AVAILABLE NOW ---
+  // --- FREE ---
   {
-    icon: 'bi-hourglass-split',
-    title: 'The 60-Minute Wall',
-    desc: 'Try to open a blocked site and a 60-minute timer kicks in. Leave the tab or refresh, and it starts over from zero.',
+    icon: 'bi-shield-lock',
+    title: 'Phone-wide Blocking',
+    desc: 'Adult sites are blocked across the browsers and apps on your Android phone. The check stays on your phone.',
     color: 'blue',
     paid: false
   },
   {
-    icon: 'bi-incognito',
-    title: 'Incognito Covered',
-    desc: 'Blocked sites are closed in incognito windows too. Private browsing is no way around it.',
+    icon: 'bi-hourglass-split',
+    title: 'The 1-Hour Wait',
+    desc: 'Turning protection off takes a typed passage and a full hour. Most urges are gone long before that.',
     color: 'blue',
     paid: false
   },
   {
     icon: 'bi-chat-dots',
     title: 'AI Companion',
-    desc: 'When a block hits, talk it through with a supportive AI coach while the timer runs. Free to use.',
+    desc: 'When an urge hits, talk it through with a warm, supportive AI. Free to use.',
     color: 'blue',
     paid: false
   },
 
   // --- PREMIUM ---
   {
-    icon: 'bi-shield-check',
-    title: 'Accountability Partner',
-    desc: "Link a friend you trust. They're emailed if you try to uninstall LumaGuard or if it goes silent for 12 hours.",
+    icon: 'bi-envelope-paper',
+    title: 'Accountability Partners',
+    desc: 'People you trust are emailed if you start turning protection off. They never see what you browse.',
     color: 'green',
     paid: true
   },
-
-  // --- ON THE ROADMAP ---
   {
-    icon: 'bi-phone',
-    title: 'Multi-Device Sync',
-    desc: 'Cover your laptop, phone, and tablet together. If you try to bypass the block on one, the others know.',
+    icon: 'bi-moon-stars',
+    title: 'Night Shield',
+    desc: 'Protection stays on, and locked, through your sleep hours, when urges hit hardest.',
     color: 'green',
-    soon: true
+    paid: true
   },
   {
     icon: 'bi-people',
     title: 'Squads',
-    desc: 'Tackle this with up to 4 friends, with joint streaks and private accountability alerts.',
+    desc: 'Tackle this with up to 4 friends: invite-only, with a shared streak board and cheers.',
     color: 'green',
-    soon: true
+    squad: true
   }
 ]
 
@@ -73,9 +71,9 @@ export default function FeaturesTeaser() {
               viewport={{ once: true, margin: "-50px" }}
               transition={{ duration: 0.5, delay: index * 0.1 }}
             >
-              {feature.soon ? (
-                <div className="paid-badge soon">
-                  <i className="bi bi-clock"></i> Coming soon
+              {feature.squad ? (
+                <div className="paid-badge">
+                  <i className="bi bi-people"></i> Squad
                 </div>
               ) : feature.paid ? (
                 <div className="paid-badge">
