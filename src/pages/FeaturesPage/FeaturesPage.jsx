@@ -3,50 +3,106 @@ import { motion } from 'framer-motion'
 import './FeaturesPage.css'
 
 const features = [
-  // --- AVAILABLE NOW (FREE) ---
+  // --- FREE ---
+  {
+    icon: 'bi-shield-lock',
+    title: 'Phone-wide Blocking',
+    desc: 'Adult sites are blocked across the browsers and apps on your Android phone. The check happens on your phone, and we never see what you visit.',
+    tier: 'free'
+  },
   {
     icon: 'bi-hourglass-split',
-    title: 'The 60-Minute Wall',
-    desc: 'Try to open a blocked site and a 60-minute timer kicks in. Leave the tab, refresh, or search again, and it starts over from zero.',
+    title: 'The 1-Hour Wait',
+    desc: 'To turn protection off, you first finish a short typed passage and then wait one full hour. Most urges are gone long before it ends.',
     tier: 'free'
   },
   {
-    icon: 'bi-keyboard',
-    title: 'The 100-Word Key',
-    desc: 'To uninstall LumaGuard, you first type out a 100-word passage by hand. Pasting is blocked. Just enough friction to break the trance.',
+    icon: 'bi-lock',
+    title: 'Block Uninstall',
+    desc: 'Turn on uninstall protection and LumaGuard cannot be removed on impulse. Letting it go takes the same passage and the same hour.',
     tier: 'free'
   },
   {
-    icon: 'bi-incognito',
-    title: 'Incognito Covered',
-    desc: 'Blocked sites are closed in incognito windows too. (Turn on "Allow in Incognito" for LumaGuard in Chrome.)',
+    icon: 'bi-bank',
+    title: 'Banking Apps Work',
+    desc: 'Some banking apps refuse to run while any VPN is on. Pick them once and they skip LumaGuard, so you can still pay and transfer.',
     tier: 'free'
   },
   {
     icon: 'bi-chat-dots',
     title: 'AI Companion',
-    desc: 'When a block hits, talk it through with a supportive AI coach while the timer runs. Free, with a generous daily message limit.',
+    desc: 'When an urge hits, talk it through with a warm, supportive AI. Free, with a daily message limit. Tap a feeling like Bored or Lonely and it answers that.',
     tier: 'free'
   },
   {
     icon: 'bi-calendar-check',
     title: 'Days Safe Streak',
-    desc: 'A streak that resets if you get blocked, so it reflects real progress. Your best streak is always saved.',
+    desc: 'A streak that reflects real progress. Your best streak is always saved.',
     tier: 'free'
   },
   {
     icon: 'bi-wind',
-    title: 'Breathing Screen',
-    desc: 'A calm, guided breathing screen on our website, one tap away whenever you need to settle.',
+    title: 'Urge Button',
+    desc: 'One big button for the hard moments: guided breathing, a soft sound if you want it, and your own reasons shown back to you.',
+    tier: 'free'
+  },
+  {
+    icon: 'bi-heart',
+    title: 'My Reasons',
+    desc: 'Write why you are quitting and who to call. It is kept only on your phone, and shown to you when you need it most.',
     tier: 'free'
   },
 
   // --- PREMIUM ---
   {
-    icon: 'bi-shield-check',
-    title: 'Accountability Partner',
-    desc: "Link a friend you trust. They're emailed if you open the uninstall page, finish the uninstall steps, remove them, or if LumaGuard goes silent for 12 hours.",
+    icon: 'bi-envelope-paper',
+    title: 'Accountability Partners',
+    desc: 'Choose up to 3 people you trust. They get an email when you start turning protection off, and when it is actually off. They never see what you browse.',
     tier: 'premium'
+  },
+  {
+    icon: 'bi-music-note-beamed',
+    title: 'Guided Pauses',
+    desc: 'Step-by-step sessions with calming sounds: breathing, grounding, riding the urge and a cold-water reset.',
+    tier: 'premium'
+  },
+  {
+    icon: 'bi-graph-up',
+    title: 'Trigger Insights',
+    desc: 'See what sets off your urges and when they hit hardest, built from the tags you pick. It stays on your phone.',
+    tier: 'premium'
+  },
+  {
+    icon: 'bi-moon-stars',
+    title: 'Night Shield',
+    desc: 'Pick your sleep hours. While it is on, protection stays on and cannot be turned off, even by you.',
+    tier: 'premium'
+  },
+  {
+    icon: 'bi-signpost-split',
+    title: '30-Day Reset',
+    desc: 'One short step a day for 30 days: a lesson, a task and a question. Then a weekly check-in to keep you steady.',
+    tier: 'premium'
+  },
+  {
+    icon: 'bi-controller',
+    title: 'Distract Me Games',
+    desc: 'Fifteen short games, from bubbles and sudoku to solitaire, to give your mind somewhere else to go until the urge passes.',
+    tier: 'premium'
+  },
+
+  // --- SQUAD ---
+  {
+    icon: 'bi-people',
+    title: 'Squads',
+    desc: 'Up to 4 people on one plan. The leader invites each person by email, so nobody joins by accident. Everyone sees names and streaks, nothing else.',
+    tier: 'group'
+  },
+  {
+    icon: 'bi-chat-heart',
+    title: 'Cheers',
+    desc: 'Send a kind word to someone in your squad with one tap, like "Stay strong tonight". Preset messages only, so nothing unkind can be sent.',
+    tier: 'group'
   },
 
   // --- ON THE ROADMAP ---
@@ -58,45 +114,10 @@ const features = [
     soon: true
   },
   {
-    icon: 'bi-controller',
-    title: 'Full Distraction Library',
-    desc: 'A growing library of mini-games, puzzles, and focus soundscapes to pull your attention somewhere else.',
-    tier: 'premium',
-    soon: true
-  },
-  {
-    icon: 'bi-phone',
-    title: 'Multi-Device Sync',
-    desc: 'Cover your laptop, phone, and tablet together. If you try to get around the block on one, the others know.',
-    tier: 'premium',
-    soon: true
-  },
-  {
-    icon: 'bi-people',
-    title: 'Private & Joint Streaks',
-    desc: 'Your personal streak never resets when a friend slips. The group streak only counts days when everyone stays clean.',
-    tier: 'group',
-    soon: true
-  },
-  {
-    icon: 'bi-envelope-paper',
-    title: 'Squad Accountability',
-    desc: "Up to 4 people, each with a designated partner. Everyone else only sees an overall status, like '3 of 4 clean today.'",
-    tier: 'group',
-    soon: true
-  },
-  {
-    icon: 'bi-chat-heart',
-    title: 'Group Check-Ins',
-    desc: 'Check in together, run shared breathing sessions, and cheer each other on.',
-    tier: 'group',
-    soon: true
-  },
-  {
-    icon: 'bi-trophy',
-    title: 'Milestone Rewards',
-    desc: 'Earn badges and cosmetics at 5 days, 1 week, and 1 month.',
-    tier: 'group',
+    icon: 'bi-apple',
+    title: 'iPhone',
+    desc: 'LumaGuard starts on Android. iPhone is something we want to do later.',
+    tier: 'free',
     soon: true
   }
 ]
@@ -127,6 +148,8 @@ export default function FeaturesPage() {
                 <div className="tier-badge soon"><i className="bi bi-clock"></i> Coming soon</div>
               ) : feature.tier === 'premium' ? (
                 <div className="tier-badge premium"><i className="bi bi-gem"></i> Premium</div>
+              ) : feature.tier === 'group' ? (
+                <div className="tier-badge premium"><i className="bi bi-people"></i> Squad</div>
               ) : null}
 
               <div className={`fp-icon ${feature.tier}`}>
