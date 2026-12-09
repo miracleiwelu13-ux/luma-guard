@@ -5,28 +5,36 @@ import './FAQPage.css'
 
 const faqs = [
   {
-    q: "Can I just uninstall LumaGuard when I get an urge?",
-    a: "Not in a split second. To uninstall, you first type a 100-word passage by hand (pasting is blocked). If you have an accountability partner, they're emailed when you open the uninstall page or finish it, and also if LumaGuard goes silent for 12 hours. To be honest, Chrome never lets an extension fully stop you from removing it, so LumaGuard works by adding friction and people, not force."
+    q: "Can I just turn LumaGuard off when I get an urge?",
+    a: "Not in a split second. To turn protection off, or to allow uninstalling, you first type a short passage by hand and then wait one full hour. With Night shield on (Premium), it cannot be turned off at all during your sleep hours. Partners you choose (Premium) are emailed when you start and when it is actually off. To be honest, Android always lets the owner of a phone remove an app in the end, so LumaGuard works by adding time and people, not force."
   },
   {
     q: "Is the free version actually useful, or just a demo?",
-    a: "It's the real thing. Free includes the 60-minute timer, incognito coverage, the AI companion (with a daily message limit), the Days Safe streak, and the uninstall passage. We don't put basic safety behind a paywall."
+    a: "It's the real thing. Free includes the phone-wide blocking, the 1-hour wait, uninstall protection, the AI companion (with a daily message limit), the Days Safe streak, the urge button with breathing, and My reasons. We don't put basic safety behind a paywall."
   },
   {
-    q: "What happens if I try to visit a blocked site in a new tab?",
-    a: "As soon as you try to open a blocked site, the timer starts. If you open a new tab, refresh, or search again, it goes back to 60 minutes. So you either sit with the discomfort or close your browser completely."
+    q: "What happens if I try to open a blocked site?",
+    a: "It simply fails to load. If you keep trying, LumaGuard notices and sends you a gentle notification with a way to ride out the urge, like the breathing screen or a chat with the AI companion."
   },
   {
     q: "Is my data private?",
-    a: "We never collect which sites you visit or what you search for. Those checks happen on your device. If you create an account, we store your email and your streak dates. AI chat messages are processed by our AI provider and we don't store them. Accountability partners only get the alerts described above. The full details are in our Privacy Policy."
+    a: "We never see which sites you visit or what you search for. The checks happen on your phone. If you create an account, we store your email and your streak dates. Your reasons, your contact and your urge tags stay only on your phone. AI chat messages are processed by our AI provider and we don't store them. Partners and squad members only get what is described in the Privacy Policy. Nothing about your browsing is ever shared."
+  },
+  {
+    q: "Why does LumaGuard use a VPN connection?",
+    a: "It is how an app can check which website addresses your phone looks up, so it can block adult ones. It is a local connection that never leaves your phone. It does not send your traffic anywhere and cannot read your messages or passwords."
+  },
+  {
+    q: "Will it stop my banking app from working?",
+    a: "Some banking apps refuse to run while any VPN is on. In LumaGuard, open Banking apps and switch on your bank's app. It will skip LumaGuard and work normally. Web browsers can't be added, so websites stay protected."
   },
   {
     q: "How will the Squad plan work?",
-    a: "Squads are coming soon. Up to 4 people will be able to link their accounts. Your personal streak never resets because of anyone else, and the group streak only counts days when everyone stays clean. If someone tries to bypass the vault, the alert goes privately to their partner, who decides whether to tell the group."
+    a: "One person pays and creates a squad of up to 4. The leader invites each person by email, and nobody can join without an invite. Everyone sees each other's name and streak and can send a kind preset message. Squads open with the paid plans."
   },
   {
-    q: "Will this block apps on my phone?",
-    a: "Not yet. Today LumaGuard blocks Chrome on your computer. Multi-device support, including Safari on iOS, Chrome on Android, and other desktop browsers, is planned for a future update."
+    q: "Is there an iPhone version?",
+    a: "Not yet. LumaGuard starts on Android. iPhone is something we want to do later."
   }
 ]
 
