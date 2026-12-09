@@ -1,5 +1,5 @@
 // One place for values used across the site.
-export const CONTACT_EMAIL = 'miracleiwelu13@gmail.com' // swap for hello@lumaguard.app once email forwarding is set up
+export const CONTACT_EMAIL = 'hello@lumaguard.app'
 
 // Safe to be public: the publishable key only allows what the database rules allow (waitlist inserts).
 export const SUPABASE_URL = 'https://zextgguldxwcuzanotot.supabase.co'
