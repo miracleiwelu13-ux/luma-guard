@@ -26,6 +26,7 @@ export default function Footer() {
             <Link to="/features">Features</Link>
             <Link to="/pricing">Pricing</Link>
             <Link to="/assessment">Take the Assessment</Link>
+            <Link to="/lumi">Meet Lumi</Link>
           </div>
 
           {/* Support Links */}
