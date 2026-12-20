@@ -14,6 +14,7 @@ import PanicPage from './pages/PanicPage/PanicPage'
 import ContactPage from './pages/ContactPage/ContactPage'
 import FAQPage from './pages/FAQPage/FAQPage'
 import GetStartedPage from './pages/GetStartedPage/GetStartedPage'
+import LumiPage from './pages/LumiPage/LumiPage'
 
 function App() {
   return (
@@ -36,6 +37,7 @@ function App() {
               <Route path="/contact" element={<ContactPage />} />
               <Route path="/faq" element={<FAQPage />} />
               <Route path="/get-started" element={<GetStartedPage />} />
+              <Route path="/lumi" element={<LumiPage />} />
               
               <Route path="/article/:id" element={<ArticlePage />} />
               
