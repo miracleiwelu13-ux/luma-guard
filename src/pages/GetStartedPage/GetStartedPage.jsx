@@ -2,6 +2,7 @@ import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import { motion } from 'framer-motion'
 import { SUPABASE_URL, SUPABASE_PUBLISHABLE_KEY } from '../../config'
+import Lumi from '../../components/Lumi/Lumi'
 import './GetStartedPage.css'
 
 export default function GetStartedPage() {
@@ -52,8 +53,8 @@ export default function GetStartedPage() {
               initial={{ opacity: 0, y: 10 }}
               animate={{ opacity: 1, y: 0 }}
             >
-              <i className="bi bi-check-circle-fill"></i>
-              <h3>You're on the list.</h3>
+              <Lumi size={84} mood="cheer" className="gs-success-lumi" />
+              <h3>You're on the list!</h3>
               <p>Keep an eye on your inbox. We'll email you when LumaGuard is on Google Play.</p>
             </motion.div>
           ) : (
@@ -89,42 +90,51 @@ export default function GetStartedPage() {
           </div>
         </div>
 
-        {/* Right Side: Computer Mockup */}
-        <motion.div 
+        {/* Right Side: Phone mockup of the app (example numbers) */}
+        <motion.div
           className="gs-visual"
           initial={{ opacity: 0, x: 20 }}
           animate={{ opacity: 1, x: 0 }}
           transition={{ duration: 0.8 }}
         >
-          <div className="laptop-mockup">
-            <div className="laptop-screen">
-              {/* Fake browser UI inside the laptop */}
-              <div className="browser-bar">
-                <div className="dots"><span></span><span></span><span></span></div>
-                <div className="url-bar">LumaGuard for Android</div>
+          <div className="phone-mockup">
+            <div className="phone-notch"></div>
+            <div className="phone-screen">
+              <div className="ph-top">
+                <i className="bi bi-shield-lock-fill"></i> LumaGuard
               </div>
-              {/* Extension UI */}
-              <div className="extension-ui">
-                <div className="ext-status">
-                  <i className="bi bi-shield-lock-fill"></i>
-                  <div>
-                    <h4>Protection is on</h4>
-                    <p>Adult sites are blocked.</p>
+
+              <div className="ph-lumi">
+                <Lumi size={74} mood="cheer" />
+                <div className="ph-bubble">A whole week and more! I am so proud.</div>
+              </div>
+
+              <div className="ph-streak">
+                <div className="ph-ring">
+                  <svg viewBox="0 0 100 100">
+                    <circle cx="50" cy="50" r="42" className="ph-ring-bg" />
+                    <circle cx="50" cy="50" r="42" className="ph-ring-fg" />
+                  </svg>
+                  <div className="ph-ring-text">
+                    <strong>9</strong>
+                    <span>days safe</span>
                   </div>
                 </div>
-                <div className="ext-stats">
-                  <div className="stat">
-                    <span className="stat-num">14</span>
-                    <span className="stat-label">Days safe (example)</span>
-                  </div>
-                  <div className="stat">
-                    <span className="stat-num">0</span>
-                    <span className="stat-label">Blocks today (example)</span>
-                  </div>
+                <div className="ph-streak-text">
+                  <small>YOUR STREAK</small>
+                  <p>5 more days to reach 14</p>
                 </div>
               </div>
+
+              <div className="ph-urge">
+                <i className="bi bi-heart-fill"></i> I feel an urge
+              </div>
+
+              <div className="ph-on">
+                <i className="bi bi-check-circle-fill"></i> Protection is on
+              </div>
+              <div className="ph-example">Example screen</div>
             </div>
-            <div className="laptop-base"></div>
           </div>
         </motion.div>
 
