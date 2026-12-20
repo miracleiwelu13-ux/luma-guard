@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { Link, NavLink } from 'react-router-dom'
 import { motion, AnimatePresence } from 'framer-motion'
+import Lumi from '../Lumi/Lumi'
 import './Navbar.css'
 
 const links = [
@@ -28,7 +29,7 @@ function Navbar() {
               <i className="bi bi-list"></i>
             </button>
             <Link to="/" className="nav-logo">
-              <i className="bi bi-shield-lock-fill nav-logo-icon"></i> LUMA GUARD
+              <Lumi size={40} /> LUMA GUARD
             </Link>
           </div>
 
@@ -64,7 +65,9 @@ function Navbar() {
               transition={{ type: 'spring', damping: 25, stiffness: 200 }}
             >
               <div className="drawer-header">
-                <span className="drawer-logo">Luma Guard</span>
+                <span className="drawer-logo" style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
+                  <Lumi size={36} /> Luma Guard
+                </span>
                 <button className="close-btn" onClick={toggleMenu}>
                   <i className="bi bi-x-lg"></i>
                 </button>
@@ -85,7 +88,7 @@ function Navbar() {
 
               <div className="drawer-footer">
                 <Link to="/get-started" className="btn-primary" onClick={toggleMenu}>
-                  Add to Chrome
+                  Get Started
                 </Link>
               </div>
             </motion.nav>
